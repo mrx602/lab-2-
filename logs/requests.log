@@ -1,0 +1,3 @@
+{"time":"2026-12-14T17:16:33.466Z","method":"GET","path":"/","status":200,"appName":"student-demo"}
+{"time":"2026-12-14T17:16:33.548Z","method":"GET","path":"/","status":200,"appName":"student-demo"}
+{"time":"2026-12-14T17:16:33.618Z","method":"GET","path":"/missing","status":404,"appName":"student-demo"}
